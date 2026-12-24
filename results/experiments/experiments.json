@@ -1,0 +1,491 @@
+{
+  "ratio_sweep": [
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 226,
+      "n_inliers": 189,
+      "inlier_ratio": 0.8363,
+      "reproj_mean_px": 0.5757,
+      "ransac_iters": 50,
+      "time_s": 0.253,
+      "panorama_size": [
+        1037,
+        599
+      ],
+      "ratio": 0.6
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 242,
+      "n_inliers": 212,
+      "inlier_ratio": 0.876,
+      "reproj_mean_px": 0.6798,
+      "ransac_iters": 50,
+      "time_s": 0.242,
+      "panorama_size": [
+        1029,
+        589
+      ],
+      "ratio": 0.65
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 268,
+      "n_inliers": 238,
+      "inlier_ratio": 0.8881,
+      "reproj_mean_px": 0.6423,
+      "ransac_iters": 50,
+      "time_s": 0.268,
+      "panorama_size": [
+        1032,
+        594
+      ],
+      "ratio": 0.7
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 294,
+      "n_inliers": 257,
+      "inlier_ratio": 0.8741,
+      "reproj_mean_px": 0.6778,
+      "ransac_iters": 50,
+      "time_s": 0.233,
+      "panorama_size": [
+        1030,
+        591
+      ],
+      "ratio": 0.75
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 315,
+      "n_inliers": 262,
+      "inlier_ratio": 0.8317,
+      "reproj_mean_px": 0.6521,
+      "ransac_iters": 50,
+      "time_s": 0.229,
+      "panorama_size": [
+        1030,
+        593
+      ],
+      "ratio": 0.8
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 337,
+      "n_inliers": 271,
+      "inlier_ratio": 0.8042,
+      "reproj_mean_px": 0.65,
+      "ransac_iters": 50,
+      "time_s": 0.22,
+      "panorama_size": [
+        1031,
+        594
+      ],
+      "ratio": 0.85
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 361,
+      "n_inliers": 260,
+      "inlier_ratio": 0.7202,
+      "reproj_mean_px": 0.6528,
+      "ransac_iters": 59,
+      "time_s": 0.22,
+      "panorama_size": [
+        1033,
+        594
+      ],
+      "ratio": 0.9
+    }
+  ],
+  "mutual_check": [
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 294,
+      "n_inliers": 257,
+      "inlier_ratio": 0.8741,
+      "reproj_mean_px": 0.6778,
+      "ransac_iters": 50,
+      "time_s": 0.215,
+      "panorama_size": [
+        1030,
+        591
+      ],
+      "mutual_check": true
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 307,
+      "n_inliers": 257,
+      "inlier_ratio": 0.8371,
+      "reproj_mean_px": 0.6628,
+      "ransac_iters": 50,
+      "time_s": 0.218,
+      "panorama_size": [
+        1027,
+        591
+      ],
+      "mutual_check": false
+    }
+  ],
+  "rootsift": [
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 294,
+      "n_inliers": 257,
+      "inlier_ratio": 0.8741,
+      "reproj_mean_px": 0.6778,
+      "ransac_iters": 50,
+      "time_s": 0.228,
+      "panorama_size": [
+        1030,
+        591
+      ],
+      "rootsift": false
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 296,
+      "n_inliers": 248,
+      "inlier_ratio": 0.8378,
+      "reproj_mean_px": 0.6122,
+      "ransac_iters": 50,
+      "time_s": 0.221,
+      "panorama_size": [
+        1033,
+        596
+      ],
+      "rootsift": true
+    }
+  ],
+  "ransac_threshold": [
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 294,
+      "n_inliers": 166,
+      "inlier_ratio": 0.5646,
+      "reproj_mean_px": 0.4244,
+      "ransac_iters": 88,
+      "time_s": 0.24,
+      "panorama_size": [
+        1037,
+        598
+      ],
+      "threshold_px": 1.0
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 294,
+      "n_inliers": 257,
+      "inlier_ratio": 0.8741,
+      "reproj_mean_px": 0.6778,
+      "ransac_iters": 50,
+      "time_s": 0.224,
+      "panorama_size": [
+        1030,
+        591
+      ],
+      "threshold_px": 2.0
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 294,
+      "n_inliers": 271,
+      "inlier_ratio": 0.9218,
+      "reproj_mean_px": 0.7339,
+      "ransac_iters": 50,
+      "time_s": 0.218,
+      "panorama_size": [
+        1029,
+        592
+      ],
+      "threshold_px": 3.0
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 294,
+      "n_inliers": 280,
+      "inlier_ratio": 0.9524,
+      "reproj_mean_px": 0.8072,
+      "ransac_iters": 50,
+      "time_s": 0.223,
+      "panorama_size": [
+        1031,
+        592
+      ],
+      "threshold_px": 5.0
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 294,
+      "n_inliers": 283,
+      "inlier_ratio": 0.9626,
+      "reproj_mean_px": 0.8468,
+      "ransac_iters": 50,
+      "time_s": 0.226,
+      "panorama_size": [
+        1030,
+        592
+      ],
+      "threshold_px": 8.0
+    }
+  ],
+  "noise": [
+    {
+      "n_keypoints": [
+        1127,
+        1039
+      ],
+      "n_matches": 294,
+      "n_inliers": 257,
+      "inlier_ratio": 0.8741,
+      "reproj_mean_px": 0.6778,
+      "ransac_iters": 50,
+      "time_s": 0.224,
+      "panorama_size": [
+        1030,
+        591
+      ],
+      "noise_sigma": 0
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1088
+      ],
+      "n_matches": 276,
+      "n_inliers": 246,
+      "inlier_ratio": 0.8913,
+      "reproj_mean_px": 0.6853,
+      "ransac_iters": 50,
+      "time_s": 0.224,
+      "panorama_size": [
+        1029,
+        591
+      ],
+      "noise_sigma": 5
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1254
+      ],
+      "n_matches": 272,
+      "n_inliers": 232,
+      "inlier_ratio": 0.8529,
+      "reproj_mean_px": 0.7037,
+      "ransac_iters": 50,
+      "time_s": 0.229,
+      "panorama_size": [
+        1031,
+        592
+      ],
+      "noise_sigma": 10
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1316
+      ],
+      "n_matches": 215,
+      "n_inliers": 164,
+      "inlier_ratio": 0.7628,
+      "reproj_mean_px": 0.7339,
+      "ransac_iters": 61,
+      "time_s": 0.228,
+      "panorama_size": [
+        1030,
+        590
+      ],
+      "noise_sigma": 20
+    },
+    {
+      "n_keypoints": [
+        1127,
+        1403
+      ],
+      "n_matches": 198,
+      "n_inliers": 151,
+      "inlier_ratio": 0.7626,
+      "reproj_mean_px": 0.7748,
+      "ransac_iters": 50,
+      "time_s": 0.22,
+      "panorama_size": [
+        1032,
+        593
+      ],
+      "noise_sigma": 30
+    }
+  ],
+  "exposure_compensation": [
+    {
+      "n_keypoints": [
+        1127,
+        557
+      ],
+      "n_matches": 207,
+      "n_inliers": 172,
+      "inlier_ratio": 0.8309,
+      "reproj_mean_px": 0.6323,
+      "ransac_iters": 50,
+      "time_s": 0.23,
+      "panorama_size": [
+        1032,
+        593
+      ],
+      "gain_compensation": true,
+      "overlap_diff_before": 53.53,
+      "overlap_diff_after": 4.59,
+      "gains": [
+        [
+          0.6138094019115985,
+          0.5958951184286772,
+          0.5982847821621723
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "n_keypoints": [
+        1127,
+        557
+      ],
+      "n_matches": 207,
+      "n_inliers": 172,
+      "inlier_ratio": 0.8309,
+      "reproj_mean_px": 0.6323,
+      "ransac_iters": 50,
+      "time_s": 0.187,
+      "panorama_size": [
+        1032,
+        593
+      ],
+      "gain_compensation": false,
+      "overlap_diff_before": 53.53,
+      "overlap_diff_after": 53.53,
+      "gains": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "blend": [
+    {
+      "method": "feather",
+      "gradient_energy": 2.489
+    },
+    {
+      "method": "multiband",
+      "gradient_energy": 2.514
+    }
+  ],
+  "multi_image": {
+    "n_images": 3,
+    "crop_sizes": [
+      [
+        686,
+        591
+      ],
+      [
+        403,
+        591
+      ],
+      [
+        344,
+        591
+      ]
+    ],
+    "pairs": [
+      {
+        "i": 0,
+        "n_matches": 493,
+        "n_inliers": 487,
+        "inlier_ratio": 0.9878296146044625,
+        "error": {
+          "forward_inlier_mean_px": 0.018164739466531098,
+          "forward_inlier_median_px": 0.003992613284368452,
+          "bidirectional_inlier_mean_px": 0.025688973484315883
+        },
+        "ransac_iterations": 50
+      },
+      {
+        "i": 1,
+        "n_matches": 120,
+        "n_inliers": 102,
+        "inlier_ratio": 0.85,
+        "error": {
+          "forward_inlier_mean_px": 0.006980998489991276,
+          "forward_inlier_median_px": 0.002641401524072469,
+          "bidirectional_inlier_mean_px": 0.009872850685081397
+        },
+        "ransac_iterations": 50
+      }
+    ],
+    "panorama_size": [
+      1032,
+      593
+    ],
+    "time_s": 0.35
+  }
+}
