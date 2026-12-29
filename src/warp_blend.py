@@ -107,7 +107,11 @@ def gain_compensation(images, valid_masks, prior_weight=1.0):
         b = np.array(rhs, dtype=np.float64)
         g, _, _, _ = np.linalg.lstsq(A, b, rcond=None)
         g[g <= 0] = 1.0
-        g = g / g.max()                      # keep the brightest image unchanged
+        # Overall scale is arbitrary: fix the geometric mean of the gains to 1
+        # so the bright and the dark image are adjusted symmetrically (dividing
+        # by the maximum instead would dim the bright image down to the dark
+        # one and make the whole panorama unnecessarily dark).
+        g = g / np.exp(np.mean(np.log(g)))
         gains.append(g)
     gains = np.array(gains)                  # (3, n): one row per colour channel
     return [gains[:, i] for i in range(n)]   # per image: (R, G, B) gains
@@ -212,4 +216,71 @@ def crop_to_content(image, valid_mask, margin=2):
     y0 = max(0, int(ys.min()) - margin)
     x1 = min(image.shape[1], int(xs.max()) + 1 + margin)
     y1 = min(image.shape[0], int(ys.max()) + 1 + margin)
+    return image[y0:y1, x0:x1], (x0, y0)
+
+
+def largest_inscribed_rectangle(mask):
+    """Largest axis-aligned rectangle fully inside a boolean mask.
+
+    Classic "maximal rectangle in a binary matrix" algorithm: for every row
+    the consecutive run heights are updated and the largest rectangle in the
+    histogram is found with a monotonic stack.  Runs in O(H * W).
+
+    Returns
+    -------
+    (x0, y0, x1, y1) in pixel coordinates (x1 / y1 exclusive), or None if
+    the mask is empty.
+    """
+    mask = np.asarray(mask, dtype=bool)
+    if mask.ndim != 2 or not mask.any():
+        return None
+    h, w = mask.shape
+    heights = np.zeros(w, dtype=np.int32)
+    best_area = 0
+    best_box = None
+    for y in range(h):
+        heights = np.where(mask[y], heights + 1, 0)
+        # largest rectangle in the current histogram
+        stack = []          # (start_x, height)
+        for x in range(w + 1):
+            cur = int(heights[x]) if x < w else 0
+            start = x
+            while stack and stack[-1][1] > cur:
+                sx, sh = stack.pop()
+                area = sh * (x - sx)
+                if area > best_area:
+                    best_area = area
+                    best_box = (sx, y - sh + 1, x, y + 1)
+                start = sx
+            if not stack or stack[-1][1] < cur:
+                stack.append((start, cur))
+    if best_box is None:
+        return None
+    # tighten the box to the exact non-empty extent (the last row/column may
+    # extend past the rectangle when the histogram was flushed)
+    x0, y0, x1, y1 = best_box
+    x1 = min(x1, w)
+    y1 = min(y1, h)
+    return int(x0), int(y0), int(x1), int(y1)
+
+
+def crop_to_inscribed(image, valid_mask, margin=0):
+    """Crop to the largest rectangle that contains no black border pixels.
+
+    Unlike ``crop_to_content`` (bounding box, which keeps the black wedges
+    left by the perspective warp inside the rectangle), every pixel of the
+    returned crop is covered by at least one image.  The price is that some
+    content near the corners is discarded, so it is an option
+    (``crop_mode="inscribed"``) rather than the default.
+    """
+    box = largest_inscribed_rectangle(valid_mask)
+    if box is None:
+        return image, (0, 0)
+    x0, y0, x1, y1 = box
+    x0 = max(0, x0 + margin)
+    y0 = max(0, y0 + margin)
+    x1 = min(image.shape[1], x1 - margin)
+    y1 = min(image.shape[0], y1 - margin)
+    if x1 - x0 < 2 or y1 - y0 < 2:
+        return image, (0, 0)
     return image[y0:y1, x0:x1], (x0, y0)

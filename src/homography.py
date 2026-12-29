@@ -112,7 +112,8 @@ def _is_degenerate(pts):
 
 
 def ransac_homography(src, dst, threshold=2.0, max_iters=5000,
-                      confidence=0.999, seed=0, min_inliers=8):
+                      confidence=0.999, seed=0, min_inliers=8,
+                      record_history=False):
     """Estimate H with RANSAC using the bidirectional transfer error.
 
     Parameters
@@ -122,6 +123,11 @@ def ransac_homography(src, dst, threshold=2.0, max_iters=5000,
         when the bidirectional squared error is below threshold^2 (sum of the
         two squared distances).  ``threshold=2.0`` matches the course's
         ``ransacfithomography(pp1Homo, pp2Homo, 2.0)``.
+    record_history : bool
+        If True, also return a ``history`` list with one entry per RANSAC
+        iteration (sampled indices, candidate homography, inlier count).  It
+        is only used for visualisation (see ``scripts/make_animation.py``) and
+        does not change the estimation itself.
     """
     src = np.asarray(src, dtype=np.float64)
     dst = np.asarray(dst, dtype=np.float64)
@@ -135,6 +141,7 @@ def ransac_homography(src, dst, threshold=2.0, max_iters=5000,
     best_count = 0
     iterations = 0
     needed = max_iters
+    history = []
 
     while iterations < needed and iterations < max_iters:
         iterations += 1
@@ -150,6 +157,14 @@ def ransac_homography(src, dst, threshold=2.0, max_iters=5000,
         err = bidirectional_error(h, src, dst)
         mask = err < threshold ** 2
         count = int(mask.sum())
+        if record_history:
+            history.append({
+                "iteration": iterations,
+                "sample": idx.tolist(),
+                "n_inliers": count,
+                "is_best": bool(count > best_count),
+                "H": h.tolist(),
+            })
         if count > best_count:
             best_count, best_mask, best_h = count, mask, h
             w = count / float(n)
@@ -169,7 +184,7 @@ def ransac_homography(src, dst, threshold=2.0, max_iters=5000,
     H = refine_homography(H, src[best_mask], dst[best_mask])
     err = bidirectional_error(H, src, dst)
     mask = err < threshold ** 2
-    return {
+    result = {
         "H": H,
         "inlier_mask": mask,
         "n_inliers": int(mask.sum()),
@@ -177,6 +192,9 @@ def ransac_homography(src, dst, threshold=2.0, max_iters=5000,
         "iterations": iterations,
         "threshold_px": threshold,
     }
+    if record_history:
+        result["history"] = history
+    return result
 
 
 def transform_summary(H, src, dst, inlier_mask=None):

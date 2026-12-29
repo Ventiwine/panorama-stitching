@@ -70,6 +70,9 @@ def main():
     ap.add_argument("--levels", type=int, default=5)
     ap.add_argument("--no-gain", action="store_true")
     ap.add_argument("--no-crop", action="store_true")
+    ap.add_argument("--crop-mode", choices=["bbox", "inscribed"], default="bbox",
+                    help="bbox: bounding box of the valid region (default); "
+                         "inscribed: largest rectangle without black corners")
     args = ap.parse_args()
 
     cfg = StitchConfig(
@@ -77,7 +80,8 @@ def main():
         use_rootsift=args.rootsift, mutual_check=not args.no_mutual,
         ransac_threshold=args.ransac_threshold, ransac_max_iters=args.ransac_iters,
         seed=args.seed, blend=args.blend, levels=args.levels,
-        gain_compensation=not args.no_gain, crop=not args.no_crop)
+        gain_compensation=not args.no_gain, crop=not args.no_crop,
+        crop_mode=args.crop_mode)
 
     images = [read_image(p) for p in args.images]
     tag = args.tag or os.path.splitext(os.path.basename(args.images[0]))[0]

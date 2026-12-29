@@ -379,8 +379,11 @@ add_bullets(slide, [
 slide = add_slide("4.4 融合方法对比与多图拼接")
 add_bullets(slide, [
     "融合对比（图像 2 压暗、关闭增益补偿以暴露接缝）：羽化 vs 多频带。",
-    "多图支持：把两两单应矩阵串联到公共参考坐标系；合成的三视图测试重建出 1032×593 的全景图，"
-    "两个图像对的内点率分别为 98.8% 与 85.0%。",
+    "多图支持：把两两单应矩阵串联到公共参考坐标系；合成的三视图测试重建出 %d×%d 的全景图，"
+    "两个图像对的内点率分别为 %.1f%% 与 %.1f%%。"
+    % (exp["multi_image"]["panorama_size"][0], exp["multi_image"]["panorama_size"][1],
+       100 * exp["multi_image"]["pairs"][0]["inlier_ratio"],
+       100 * exp["multi_image"]["pairs"][1]["inlier_ratio"]),
 ], left=0.45, top=0.9, width=12.4, height=1.6, size=14, line_spacing=1.05)
 add_image(slide, os.path.join(RES, "experiments", "blend_feather.png"),
           0.45, 2.6, 6.1, 3.2, "羽化融合（未做增益补偿）")

@@ -407,8 +407,11 @@ add_bullets(slide, [
     "Blending comparison (image 2 darkened, gain compensation disabled to expose the seam): "
     "feather vs multi-band.",
     "Multi-image support: pairwise homographies are chained to a common reference frame; "
-    "a synthetic 3-view test reconstructed 1032 x 593 panorama with 98.8 % / 85.0 % "
-    "inlier ratios for the two pairs.",
+    "a synthetic 3-view test reconstructed %d x %d panorama with %.1f %% / %.1f %% "
+    "inlier ratios for the two pairs."
+    % (exp["multi_image"]["panorama_size"][0], exp["multi_image"]["panorama_size"][1],
+       100 * exp["multi_image"]["pairs"][0]["inlier_ratio"],
+       100 * exp["multi_image"]["pairs"][1]["inlier_ratio"]),
 ], left=0.45, top=0.95, width=12.4, height=1.6, size=14, line_spacing=1.05)
 add_image(slide, os.path.join(RES, "experiments", "blend_feather.png"),
           0.45, 2.7, 6.1, 3.1, "Feather blending (no gain compensation)")

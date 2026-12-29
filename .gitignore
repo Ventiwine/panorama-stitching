@@ -7,3 +7,6 @@ venv/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Office temporary lock files (e.g. ~$Slides.pptx)
+~$*
