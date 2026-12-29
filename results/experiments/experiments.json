@@ -10,7 +10,7 @@
       "inlier_ratio": 0.8363,
       "reproj_mean_px": 0.5757,
       "ransac_iters": 50,
-      "time_s": 0.253,
+      "time_s": 0.297,
       "panorama_size": [
         1037,
         599
@@ -27,7 +27,7 @@
       "inlier_ratio": 0.876,
       "reproj_mean_px": 0.6798,
       "ransac_iters": 50,
-      "time_s": 0.242,
+      "time_s": 0.263,
       "panorama_size": [
         1029,
         589
@@ -44,7 +44,7 @@
       "inlier_ratio": 0.8881,
       "reproj_mean_px": 0.6423,
       "ransac_iters": 50,
-      "time_s": 0.268,
+      "time_s": 0.251,
       "panorama_size": [
         1032,
         594
@@ -61,7 +61,7 @@
       "inlier_ratio": 0.8741,
       "reproj_mean_px": 0.6778,
       "ransac_iters": 50,
-      "time_s": 0.233,
+      "time_s": 0.263,
       "panorama_size": [
         1030,
         591
@@ -78,7 +78,7 @@
       "inlier_ratio": 0.8317,
       "reproj_mean_px": 0.6521,
       "ransac_iters": 50,
-      "time_s": 0.229,
+      "time_s": 0.265,
       "panorama_size": [
         1030,
         593
@@ -95,7 +95,7 @@
       "inlier_ratio": 0.8042,
       "reproj_mean_px": 0.65,
       "ransac_iters": 50,
-      "time_s": 0.22,
+      "time_s": 0.255,
       "panorama_size": [
         1031,
         594
@@ -112,7 +112,7 @@
       "inlier_ratio": 0.7202,
       "reproj_mean_px": 0.6528,
       "ransac_iters": 59,
-      "time_s": 0.22,
+      "time_s": 0.284,
       "panorama_size": [
         1033,
         594
@@ -131,7 +131,7 @@
       "inlier_ratio": 0.8741,
       "reproj_mean_px": 0.6778,
       "ransac_iters": 50,
-      "time_s": 0.215,
+      "time_s": 0.26,
       "panorama_size": [
         1030,
         591
@@ -148,7 +148,7 @@
       "inlier_ratio": 0.8371,
       "reproj_mean_px": 0.6628,
       "ransac_iters": 50,
-      "time_s": 0.218,
+      "time_s": 0.281,
       "panorama_size": [
         1027,
         591
@@ -167,7 +167,7 @@
       "inlier_ratio": 0.8741,
       "reproj_mean_px": 0.6778,
       "ransac_iters": 50,
-      "time_s": 0.228,
+      "time_s": 0.251,
       "panorama_size": [
         1030,
         591
@@ -184,7 +184,7 @@
       "inlier_ratio": 0.8378,
       "reproj_mean_px": 0.6122,
       "ransac_iters": 50,
-      "time_s": 0.221,
+      "time_s": 0.277,
       "panorama_size": [
         1033,
         596
@@ -203,7 +203,7 @@
       "inlier_ratio": 0.5646,
       "reproj_mean_px": 0.4244,
       "ransac_iters": 88,
-      "time_s": 0.24,
+      "time_s": 0.271,
       "panorama_size": [
         1037,
         598
@@ -220,7 +220,7 @@
       "inlier_ratio": 0.8741,
       "reproj_mean_px": 0.6778,
       "ransac_iters": 50,
-      "time_s": 0.224,
+      "time_s": 0.251,
       "panorama_size": [
         1030,
         591
@@ -237,7 +237,7 @@
       "inlier_ratio": 0.9218,
       "reproj_mean_px": 0.7339,
       "ransac_iters": 50,
-      "time_s": 0.218,
+      "time_s": 0.249,
       "panorama_size": [
         1029,
         592
@@ -254,7 +254,7 @@
       "inlier_ratio": 0.9524,
       "reproj_mean_px": 0.8072,
       "ransac_iters": 50,
-      "time_s": 0.223,
+      "time_s": 0.284,
       "panorama_size": [
         1031,
         592
@@ -271,7 +271,7 @@
       "inlier_ratio": 0.9626,
       "reproj_mean_px": 0.8468,
       "ransac_iters": 50,
-      "time_s": 0.226,
+      "time_s": 0.24,
       "panorama_size": [
         1030,
         592
@@ -290,7 +290,7 @@
       "inlier_ratio": 0.8741,
       "reproj_mean_px": 0.6778,
       "ransac_iters": 50,
-      "time_s": 0.224,
+      "time_s": 0.297,
       "panorama_size": [
         1030,
         591
@@ -307,7 +307,7 @@
       "inlier_ratio": 0.8913,
       "reproj_mean_px": 0.6853,
       "ransac_iters": 50,
-      "time_s": 0.224,
+      "time_s": 0.236,
       "panorama_size": [
         1029,
         591
@@ -324,7 +324,7 @@
       "inlier_ratio": 0.8529,
       "reproj_mean_px": 0.7037,
       "ransac_iters": 50,
-      "time_s": 0.229,
+      "time_s": 0.305,
       "panorama_size": [
         1031,
         592
@@ -341,7 +341,7 @@
       "inlier_ratio": 0.7628,
       "reproj_mean_px": 0.7339,
       "ransac_iters": 61,
-      "time_s": 0.228,
+      "time_s": 0.25,
       "panorama_size": [
         1030,
         590
@@ -358,7 +358,7 @@
       "inlier_ratio": 0.7626,
       "reproj_mean_px": 0.7748,
       "ransac_iters": 50,
-      "time_s": 0.22,
+      "time_s": 0.242,
       "panorama_size": [
         1032,
         593
@@ -377,24 +377,24 @@
       "inlier_ratio": 0.8309,
       "reproj_mean_px": 0.6323,
       "ransac_iters": 50,
-      "time_s": 0.23,
+      "time_s": 0.236,
       "panorama_size": [
         1032,
         593
       ],
       "gain_compensation": true,
-      "overlap_diff_before": 53.53,
-      "overlap_diff_after": 4.59,
+      "overlap_diff_before": 53.52,
+      "overlap_diff_after": 5.83,
       "gains": [
         [
-          0.6138094019115985,
-          0.5958951184286772,
-          0.5982847821621723
+          0.7834748227038473,
+          0.7719581963312524,
+          0.7735040337861415
         ],
         [
-          1.0,
-          1.0,
-          1.0
+          1.2763652015630835,
+          1.2954069336299845,
+          1.2928180802176432
         ]
       ]
     },
@@ -408,14 +408,14 @@
       "inlier_ratio": 0.8309,
       "reproj_mean_px": 0.6323,
       "ransac_iters": 50,
-      "time_s": 0.187,
+      "time_s": 0.217,
       "panorama_size": [
         1032,
         593
       ],
       "gain_compensation": false,
-      "overlap_diff_before": 53.53,
-      "overlap_diff_after": 53.53,
+      "overlap_diff_before": 53.52,
+      "overlap_diff_after": 53.52,
       "gains": [
         [
           1.0,
@@ -433,11 +433,11 @@
   "blend": [
     {
       "method": "feather",
-      "gradient_energy": 2.489
+      "gradient_energy": 2.487
     },
     {
       "method": "multiband",
-      "gradient_energy": 2.514
+      "gradient_energy": 2.512
     }
   ],
   "multi_image": {
@@ -459,25 +459,25 @@
     "pairs": [
       {
         "i": 0,
-        "n_matches": 493,
-        "n_inliers": 487,
-        "inlier_ratio": 0.9878296146044625,
+        "n_matches": 506,
+        "n_inliers": 503,
+        "inlier_ratio": 0.9940711462450593,
         "error": {
-          "forward_inlier_mean_px": 0.018164739466531098,
-          "forward_inlier_median_px": 0.003992613284368452,
-          "bidirectional_inlier_mean_px": 0.025688973484315883
+          "forward_inlier_mean_px": 0.01856041906818002,
+          "forward_inlier_median_px": 0.004462830290179785,
+          "bidirectional_inlier_mean_px": 0.026248636258851495
         },
         "ransac_iterations": 50
       },
       {
         "i": 1,
-        "n_matches": 120,
+        "n_matches": 124,
         "n_inliers": 102,
-        "inlier_ratio": 0.85,
+        "inlier_ratio": 0.8225806451612904,
         "error": {
-          "forward_inlier_mean_px": 0.006980998489991276,
-          "forward_inlier_median_px": 0.002641401524072469,
-          "bidirectional_inlier_mean_px": 0.009872850685081397
+          "forward_inlier_mean_px": 0.006855995343000029,
+          "forward_inlier_median_px": 0.0026481129166034995,
+          "bidirectional_inlier_mean_px": 0.009696080592855259
         },
         "ransac_iterations": 50
       }
@@ -486,6 +486,6 @@
       1032,
       593
     ],
-    "time_s": 0.35
+    "time_s": 0.43
   }
 }
