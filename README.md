@@ -51,7 +51,7 @@ python scripts/make_auto_demo.py   # unordered 4-photo demo -> results/auto/
 ```
 
 The stitched panorama is written to `results/sse/panorama.png`; the report is
-`report/Panorama_Stitching_Report.pptx`.
+`report/Panorama_Stitching_PPT(2)(1).pptx`.
 
 ## Presentation assets
 
@@ -172,19 +172,17 @@ src/         implementation
 scripts/     run_panorama.py, run_experiments.py, make_figures.py,
              make_animation.py, demo_gui.py, make_auto_demo.py,
              stitch.py (CLI, any photos), web_app.py (browser tool),
-             make_report.py, make_report_zh.py
+             make_report.py
 data/        sse1.png, sse2.png (course test pair; image1/image2 are identical copies)
 results/     sse/, sse_inscribed/, experiments/, figures/, animation/, demo/, auto/
-report/      Panorama_Stitching_Report.pptx
+report/      Panorama_Stitching_PPT(2)(1).pptx
 ```
 
 ## Report
 
-`report/Panorama_Stitching_Report.pptx` (15 slides, English) contains the
+`report/Panorama_Stitching_PPT(2)(1).pptx` (10 slides, English) contains the
 background, system structure, key algorithms, experimental results,
-discussion / limitations and references. A Chinese deck with the same
-structure is available at `report/Panorama_Stitching_Report_zh.pptx`
-(`python scripts/make_report_zh.py`).
+discussion / limitations and references.
 
 ## Limitations and future work
 
